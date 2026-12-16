@@ -45,5 +45,12 @@ SQLite · DB Browser for SQLite · SQL · ER/EER Modeling
 
 ## Project Status
 
-Collaborative coursework for CS2071 (Database Systems). This showcase summarizes the implementation described in the final academic report. The original database file, SQL scripts, and execution screenshots are not yet included in this public repository. The database has not been independently executed or retested for this showcase.
+Collaborative coursework for CS2071 (Database Systems). This showcase summarizes the implementation described in the final academic report. The original database file is not included. The SQL scripts below were reconstructed from the final academic report, with formatting normalized and customer details replaced with synthetic values. They are not the original submitted source files. The original report contains execution screenshots; selected screenshots have been extracted for public sharing but are not yet uploaded to this repository.
+
+## SQL Scripts
+
+- [setup.sql](setup.sql) — creates the six tables and inserts demonstration data.
+- [queries.sql](queries.sql) — demonstrates retrieval, updates, deletion, joins, aggregates, and advanced filtering.
+
+To reproduce the demonstration, create a fresh SQLite database, execute `setup.sql`, and then run the statements in `queries.sql` in sequence. The update and delete examples modify the demonstration data. These reconstructed scripts have not been independently retested for this showcase.
 
