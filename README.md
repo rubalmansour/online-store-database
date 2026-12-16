@@ -8,6 +8,12 @@ Effat University — Computer Science | Spring 2026
 
 A collaborative academic database project modeling an online store using SQLite. The project explores how relational databases organize customers, products, categories, orders, and payments, and how SQL can be used to retrieve and manage related data.
 
+## ER/EER Diagram
+
+![Original coursework ER/EER diagram](er-eer-diagram.png)
+
+The conceptual model includes payment subtypes; the SQL demonstration uses the six-table relational implementation documented in the report.
+
 ## Database Structure
 
 | Table | Purpose |
@@ -39,13 +45,39 @@ The project also identifies business rules that require additional enforcement, 
 
 The advanced query identifies products priced below the overall average and displays their categories.
 
+## SQL Execution Evidence
+
+The following screenshots are extracted from the original academic report and show the coursework demonstration.
+
+### Product Retrieval (SELECT)
+
+![Product retrieval results](select-products.png)
+
+### Updating a Product (UPDATE)
+
+![Product update and results](update-product.png)
+
+### Deleting a Product (DELETE)
+
+![Delete query](delete-query.png)
+
+![Product records after deletion](delete-result.png)
+
+### Aggregate Functions (COUNT and AVG)
+
+![Order count and average product price](aggregate-results.png)
+
+### Advanced Product Filtering
+
+![Below-average product prices with categories](advanced-filter.png)
+
 ## Tools
 
 SQLite · DB Browser for SQLite · SQL · ER/EER Modeling
 
 ## Project Status
 
-Collaborative coursework for CS2071 (Database Systems). This showcase summarizes the implementation described in the final academic report. The original database file is not included. The SQL scripts below were reconstructed from the final academic report, with formatting normalized and customer details replaced with synthetic values. They are not the original submitted source files. The original report contains execution screenshots; selected screenshots have been extracted for public sharing but are not yet uploaded to this repository.
+Collaborative coursework for CS2071 (Database Systems). This showcase summarizes the implementation described in the final academic report. The original database file is not included. The SQL scripts below were reconstructed from the final academic report, with formatting normalized and customer details replaced with synthetic values. They are not the original submitted source files. Selected original execution screenshots and the ER/EER diagram are included above as evidence of the coursework demonstration.
 
 ## SQL Scripts
 
