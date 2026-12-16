@@ -10,7 +10,7 @@ A collaborative academic database project modeling an online store using SQLite.
 
 ## ER/EER Diagram
 
-![Original coursework ER/EER diagram](er-eer-diagram.png)
+![Original coursework ER/EER diagram](screenshots/er-eer-diagram.png)
 
 The conceptual model includes payment subtypes; the SQL demonstration uses the six-table relational implementation documented in the report.
 
@@ -51,25 +51,25 @@ The following screenshots are extracted from the original academic report and sh
 
 ### Product Retrieval (SELECT)
 
-![Product retrieval results](select-products.png)
+![Product retrieval results](screenshots/select-products.png)
 
 ### Updating a Product (UPDATE)
 
-![Product update and results](update-product.png)
+![Product update and results](screenshots/update-product.png)
 
 ### Deleting a Product (DELETE)
 
-![Delete query](delete-query.png)
+![Delete query](screenshots/delete-query.png)
 
-![Product records after deletion](delete-result.png)
+![Product records after deletion](screenshots/delete-result.png)
 
 ### Aggregate Functions (COUNT and AVG)
 
-![Order count and average product price](aggregate-results.png)
+![Order count and average product price](screenshots/aggregate-results.png)
 
 ### Advanced Product Filtering
 
-![Below-average product prices with categories](advanced-filter.png)
+![Below-average product prices with categories](screenshots/advanced-filter.png)
 
 ## Tools
 
