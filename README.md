@@ -10,7 +10,9 @@ A collaborative academic database project modeling an online store using SQLite.
 
 ## ER/EER Diagram
 
-![Original coursework ER/EER diagram](screenshots/er-eer-diagram.png)
+<p align="center">
+  <img src="screenshots/01-er-eer-diagram.png" alt="Original coursework ER/EER diagram" width="720">
+</p>
 
 The conceptual model includes payment subtypes; the SQL demonstration uses the six-table relational implementation documented in the report.
 
@@ -47,29 +49,26 @@ The advanced query identifies products priced below the overall average and disp
 
 ## SQL Execution Evidence
 
-The following screenshots are extracted from the original academic report and show the coursework demonstration.
+Original coursework screenshots, arranged in the order of the database demonstration.
 
-### Product Retrieval (SELECT)
+| Step | Operation | Evidence |
+| --- | --- | --- |
+| 02 | Retrieve products (SELECT) | [View screenshot](screenshots/02-select-products.png) |
+| 03 | Update a product (UPDATE) | [View screenshot](screenshots/03-update-product.png) |
+| 04 | Delete a product (DELETE) | [View query](screenshots/04-delete-query.png) |
+| 05 | Verify deletion | [View result](screenshots/05-delete-result.png) |
+| 06 | Aggregate functions (COUNT and AVG) | [View results](screenshots/06-aggregate-results.png) |
+| 07 | Advanced filtering | [View result](screenshots/07-advanced-filter.png) |
 
-![Product retrieval results](screenshots/select-products.png)
+### Featured Result — Advanced Product Filtering
 
-### Updating a Product (UPDATE)
+<p align="center">
+  <img src="screenshots/07-advanced-filter.png" alt="Products below the average price, sorted by price with category names" width="640">
+</p>
 
-![Product update and results](screenshots/update-product.png)
+The original report demonstrates an average product price of 550 and returns Keyboard (200) and Laptop (250) as the below-average products.
 
-### Deleting a Product (DELETE)
-
-![Delete query](screenshots/delete-query.png)
-
-![Product records after deletion](screenshots/delete-result.png)
-
-### Aggregate Functions (COUNT and AVG)
-
-![Order count and average product price](screenshots/aggregate-results.png)
-
-### Advanced Product Filtering
-
-![Below-average product prices with categories](screenshots/advanced-filter.png)
+[Browse all screenshots](screenshots/)
 
 ## Tools
 
@@ -77,7 +76,7 @@ SQLite · DB Browser for SQLite · SQL · ER/EER Modeling
 
 ## Project Status
 
-Collaborative coursework for CS2071 (Database Systems). This showcase summarizes the implementation described in the final academic report. The original database file is not included. The SQL scripts below were reconstructed from the final academic report, with formatting normalized and customer details replaced with synthetic values. They are not the original submitted source files. Selected original execution screenshots and the ER/EER diagram are included above as evidence of the coursework demonstration.
+Collaborative coursework for CS2071 (Database Systems). This showcase summarizes the implementation described in the final academic report. The original database file is not included. The SQL scripts below were reconstructed from the final academic report, with formatting normalized and customer details replaced with synthetic values. They are not the original submitted source files. The original ER/EER diagram and selected execution screenshots are available in the numbered screenshots folder and linked above.
 
 ## SQL Scripts
 
